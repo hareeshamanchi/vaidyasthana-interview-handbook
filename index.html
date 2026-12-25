@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaidyasthana — Complete Technical Interview Handbook</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Handbook Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-title">Vaidyasthana</div>
+          <div class="brand-sub">Interview Handbook</div>
+        </div>
+      </div>
+
+      <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div style="display:flex;justify-content:space-between;">
+          <span>Interview Prep Progress</span>
+          <strong id="sidebarPct">0%</strong>
+        </div>
+        <div class="mini-progress-bar">
+          <div id="sidebarProgressFill" class="mini-progress-fill" style="width:0%"></div>
+        </div>
+        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;">
+          <span id="sidebarBookmarks">0 bookmarked</span>
+          <button id="resetProgressBtn" class="btn btn-sm" style="padding:2px 7px;font-size:11px;">Reset</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle sidebar">☰</button>
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input id="globalSearch" class="search-input" type="search" placeholder="Search 162 questions, 272 files, 146 APIs, 18 models, glossary..." autocomplete="off" />
+          <div id="searchResults" class="search-results-dropdown" hidden></div>
+        </div>
+        <div class="topbar-actions">
+          <button id="themeToggle" class="icon-pill-btn" type="button">Dark mode</button>
+          <button id="printBtn" class="icon-pill-btn" type="button">Print</button>
+        </div>
+      </header>
+
+      <main id="content" class="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
